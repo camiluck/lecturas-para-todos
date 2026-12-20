@@ -1,0 +1,8 @@
+{
+  "all": true,
+  "include": ["src/**/*.{js,jsx}"],
+  "exclude": ["src/**/*.test.{js,jsx}", "src/__tests__/**", "src/setupTests.js", "src/mocks/server.js"],
+  "extension": [".js", ".jsx"],
+  "report-dir": "coverage-e2e",
+  "reporter": ["text", "text-summary", "html"]
+}
